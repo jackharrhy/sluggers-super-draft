@@ -21,6 +21,6 @@
     "node": ">=24.3.0"
   },
   "devDependencies": {
-    "vite-plus": "1.6.0"
+    "vite-plus": "1.12.0"
   }
 }
